@@ -1,0 +1,26 @@
+{
+  "dataset": "CTD",
+  "split_seed": 42,
+  "fold_numbering": "1..5 (NoncoRNA archive 0..4 mapped to 1..5)",
+  "inputs": [
+    {
+      "file": "CTD/all_node_features.csv",
+      "sha256": "447a4def42394807a95ea2e8bf23bb7a6c562dfa33c3583fadb7298895d20f21"
+    },
+    {
+      "file": "CTD/edges_chemical_gene.csv",
+      "sha256": "753c9231e8398c08064fecf9308674b9aa046dd9b9bd8dd5df9a86a6d63fe206"
+    },
+    {
+      "file": "CTD/edges_chemical_disease.csv",
+      "sha256": "12313c9d526c74d199a73445ef568cdd94ac43313b9bd4a5b18b8a0709e35ffc"
+    },
+    {
+      "file": "CTD/edges_gene_disease.csv",
+      "sha256": "bddea6d25c803679e61a48df5e9bd10b8c2c5c25a1f7c5f4a886823b76b98857"
+    }
+  ],
+  "nodes": 1693,
+  "features": 208,
+  "positives": 9685
+}

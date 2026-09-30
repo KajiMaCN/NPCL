@@ -1,0 +1,26 @@
+{
+  "dataset": "OpenTargets",
+  "split_seed": 42,
+  "fold_numbering": "1..5 (NoncoRNA archive 0..4 mapped to 1..5)",
+  "inputs": [
+    {
+      "file": "openTargetsSafe/all_node_features.csv",
+      "sha256": "da700851973f6a71ac5f3a677ed1b5385a8a228cefb485416f3b06b88dc15ccd"
+    },
+    {
+      "file": "openTargetsSafe/edges_drug_target.csv",
+      "sha256": "2d58bc04f4ccffbc35c01118ba9ad6cbf6aba30bb5ddb0d190e7ac15c581936f"
+    },
+    {
+      "file": "openTargetsSafe/edges_drug_disease.csv",
+      "sha256": "123657b01f0643d95e7bafcd95f92af168cfd5a790b4bddf94b145e742737a4a"
+    },
+    {
+      "file": "openTargetsSafe/edges_target_disease.csv",
+      "sha256": "5c5401f0e28271ded65c89069c1d04611c9613570b80dce31c59f5fa0346ad13"
+    }
+  ],
+  "nodes": 2335,
+  "features": 168,
+  "positives": 2174
+}

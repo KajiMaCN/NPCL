@@ -1,0 +1,26 @@
+{
+  "dataset": "PrimeKG",
+  "split_seed": 42,
+  "fold_numbering": "1..5 (NoncoRNA archive 0..4 mapped to 1..5)",
+  "inputs": [
+    {
+      "file": "PrimeKG/all_node_features.csv",
+      "sha256": "15b4582f3bc9535357a7ed0303df5b79a2e212cb8b1c7792b660304f8972176d"
+    },
+    {
+      "file": "PrimeKG/edges_drug_target.csv",
+      "sha256": "7924886a58f5d70a3759c68fe2c73a84bd2faced975cc65fd9c4eb168c8b6df2"
+    },
+    {
+      "file": "PrimeKG/edges_drug_disease.csv",
+      "sha256": "1cef4041c53605d364cf239002ee21208282d18f3d915645a39ca2c6d237ce03"
+    },
+    {
+      "file": "PrimeKG/edges_target_disease.csv",
+      "sha256": "0c5cf845e4d4546d1032a06cc611ff6c7b64bbd6a3e52d8e1f3fc2fc680ef50d"
+    }
+  ],
+  "nodes": 1660,
+  "features": 168,
+  "positives": 3808
+}

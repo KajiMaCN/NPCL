@@ -1,0 +1,14 @@
+{
+  "dataset": "OpenTargets",
+  "seed": 42,
+  "epochs": 200,
+  "min_epochs": 40,
+  "hidden_dim": 48,
+  "communication_rank": 32,
+  "dropout": 0.059678,
+  "lr": 0.00142335204,
+  "weight_decay": 0.00000422599073,
+  "patience": 25,
+  "source_batch_size": 4,
+  "eval_source_batch_size": 4
+}

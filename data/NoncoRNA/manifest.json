@@ -1,0 +1,54 @@
+{
+  "dataset": "NoncoRNA",
+  "split_seed": 42,
+  "fold_numbering": "1..5 (NoncoRNA archive 0..4 mapped to 1..5)",
+  "inputs": [
+    {
+      "file": "all_node_features.csv",
+      "sha256": "31de80765333d542f972920b4c82845d4a25132f237dad4fc49bd140f73b666b"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/ncrna_nodes.csv",
+      "sha256": "c523ed81ed5387b26bc535f9d365560733cdbb98604949c7c8aed1f1f9ae12c1"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/drug_nodes.csv",
+      "sha256": "a68390c48bc41818129ae55a82174c3223615769d13a2c04bbcbb68732f1ce05"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/phenotype_nodes.csv",
+      "sha256": "6b927b6a979e4710d3e1c8d8a1d5a72fa02730d1ef6e7a1be4a9cdcde417fdbc"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/positive_pairs.csv",
+      "sha256": "11fe36861de7fbf8197d6d97c63223fd51e256c7899977d7cd5c9518d407107a"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/pair_phenotype_evidence.csv",
+      "sha256": "fa7dfbb4506167562a1e7181d8b289d5919ce0f6ae60c067c413bc7a7f115aa2"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/fold0.npz",
+      "sha256": "7ccc7374186f3cf6c7609a99b6108774745477d5a150d8bed7ed399debe4581d"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/fold1.npz",
+      "sha256": "ceb267b5826510d0eba16a6d34257ded20c4b414766358153d4a3abc916247fa"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/fold2.npz",
+      "sha256": "343a240ee6c24b9856d0f65da94714abb3034c359425e6139555ec08f7b1bdd7"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/fold3.npz",
+      "sha256": "83818a4492298f4f64242644e51e24dc9588669dc606b149131c09918a88b124"
+    },
+    {
+      "file": "NoncoRNASafeAssociation/fold4.npz",
+      "sha256": "401fca70f6f7b91e4363eb47d59a1096f30c0849324ccd5384886ca0bd8b3b31"
+    }
+  ],
+  "nodes": 690,
+  "features": 2761,
+  "positives": 1970
+}
