@@ -1,0 +1,56 @@
+{
+  "flock26": {
+    "PrimeKG": 25,
+    "OpenTargets": 25,
+    "CTD": 25,
+    "NoncoRNA": 17
+  },
+  "epignn25": {
+    "PrimeKG": 5,
+    "OpenTargets": 29,
+    "CTD": 17,
+    "NoncoRNA": 19
+  },
+  "dsnn26": {
+    "PrimeKG": 25,
+    "OpenTargets": 11,
+    "CTD": 25,
+    "NoncoRNA": 25
+  },
+  "shr25": {
+    "PrimeKG": 0,
+    "OpenTargets": 16,
+    "CTD": 19,
+    "NoncoRNA": 25
+  },
+  "hyper26": {
+    "PrimeKG": 17,
+    "OpenTargets": 7,
+    "CTD": 17,
+    "NoncoRNA": 25
+  },
+  "cusp25": {
+    "PrimeKG": 9,
+    "OpenTargets": 17,
+    "CTD": 17,
+    "NoncoRNA": 25
+  },
+  "dshn26": {
+    "PrimeKG": 25,
+    "OpenTargets": 29,
+    "CTD": 25,
+    "NoncoRNA": 5
+  },
+  "biopathnet": {
+    "PrimeKG": 29,
+    "OpenTargets": 27,
+    "CTD": 16,
+    "NoncoRNA": 0
+  },
+  "npcl": {
+    "PrimeKG": 16,
+    "OpenTargets": 28,
+    "CTD": 27,
+    "NoncoRNA": 17
+  }
+}

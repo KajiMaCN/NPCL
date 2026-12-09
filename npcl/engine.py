@@ -56,7 +56,7 @@ def predict(model, graph, prepared, links, batch_size=4):
     return output
 
 
-def evaluate(model, dataset, graph, prepared, batch_size=4):
+def evaluate(model, dataset, graph, prepared, batch_size=4, *, ranking_batch_size=None):
     split = dataset.split
     val_logits = predict(model, graph, prepared, split["validation_links"], batch_size)
     threshold = select_threshold(
@@ -85,7 +85,7 @@ def evaluate(model, dataset, graph, prepared, batch_size=4):
         ys.extend([int(p in test_known) for p in candidates])
     links = np.asarray(parts, dtype=np.int64).reshape(-1, 2)
     labels = np.asarray(ys, dtype=np.int64)
-    scores = predict(model, graph, prepared, links, batch_size)
+    scores = predict(model, graph, prepared, links, ranking_batch_size or batch_size)
     reciprocal, hits = [], []
     for source in np.unique(links[:, 0]):
         mask = links[:, 0] == source
